@@ -28,13 +28,15 @@ Spåkula gjetter hvem som får besøk neste gang, med to logistiske regresjonsmo
 
 ## «Er det plass på lesesalen?»
 
-[![leseplasser.no: Hvor skal du lese? Merkelappene Ledig, Få ledige og Fullt, og en tegning av Nidarosdomen.](images/leseplasser.jpg)](https://leseplasser.no)
+[![leseplasser.no: Hvor skal du lese? Merkelappene Ledig, Få ledige og Fullt, og en 3D-modell av Trondheim der husene med lesesteder er grønne, gule og røde.](images/leseplasser.jpg)](https://leseplasser.no)
 
 **Leseplasser.no** finner lesesaler, biblioteker og kafeer i 53 byer. I Trondheim kan du se hvor mange som er inne på flere av NTNU-bibliotekene akkurat nå, og alle kan melde fra: Ledig, Få ledige eller Fullt.
 
+Alle byene er bygd som 3D-modeller av ekte kartdata. Husene med lesesteder får farge etter hvor fullt det er, og du kan spole et døgn fram og se når kafeen stenger og sola går ned.
+
 Vet siden ikke, sier den «vet ikke». Den gjetter aldri. Det er mer enn man kan si om han som «bare skulle hente kaffe» og fortsatt har jakka si på den beste pulten.
 
-[leseplasser.no](https://leseplasser.no) · Next.js, TypeScript og MapLibre GL
+[leseplasser.no](https://leseplasser.no) · Next.js, TypeScript, WebGL2 og MapLibre GL
 
 ## Ellers i skuffen
 
