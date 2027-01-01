@@ -1,6 +1,6 @@
 # Hei, jeg er Jonas
 
-Jeg studerer datateknologi på NTNU og går nå 2. året.
+Jeg studerer datateknologi på NTNU.
 
 Jeg er glad i å bruke AI. Så glad at AI også har laget denne oversikten over hva jeg har jobbet med. Skulle den skryte litt mye, har jeg selvsagt ingenting med saken å gjøre.
 
