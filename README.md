@@ -1,34 +1,45 @@
-# Jonas Wiger
+# Hei, jeg er Jonas
 
-Bygger for det meste nettjenester på norske åpne data :)
+Jeg studerer datateknologi på NTNU. Noen lurer på meningen med livet. Jeg lurer på når øvingen skulle inn, om sushisjappa vasker benken og om det er plass på lesesalen.
 
-## Varde
+Så jeg har laget noe til alle tre.
 
-[![Varde — hele hverdagen, ett system. Skole, jobb, trening og AI gjennom MCP.](projects/varde/assets/varde-banner.svg)](projects/varde/README.md)
+## «Når var det den øvingen skulle inn?»
 
-**[Varde](projects/varde/README.md)** startet som en øvingsoversikt og har blitt et personlig system for skole, jobb, trening og helse. Henter automatisk fra CalOne, Canvas, Tidsbanken, Hevy, Garmin og Withings, foreslår leseøkter rundt avtalene og lar ChatGPT og Claude lese og reorganisere kalenderen gjennom MCP. En AI-vaktmester kan foreslå parserrettelser som pull requests når kildene endrer seg.
+[![Varde: Hele hverdagen, ett system. To iPhone-skjermer med dagens avtaler og ukekalenderen, foran Gamle Bybro i Trondheim.](images/varde.jpg)](https://apps.apple.com/no/app/varde-studie-og-trening/id6843937912)
 
-Next.js · TypeScript · PostgreSQL · MCP · GitHub Actions · [les prosjektpresentasjonen](projects/varde/README.md) · kildekoden er privat
+**Varde** samler timeplan, øvinger, jobbvakter og trening i én kalender, så du slipper å lete i fire apper for å finne ut at du egentlig skulle vært på vakt nå. Skriv «øving IT2805 fredag 14», så plukker den ut dato, klokkeslett og emne. Også uten nett.
 
-## Smilefjeskartet
+Timeplaner fra 17 universiteter og høyskoler, frister fra Canvas og vakter fra Tidsbanken. ChatGPT og Claude kan lese og endre kalenderen. Og siden en kalender fortjener utsikt, har 197 steder i Norge fått sin egen tegning.
 
-[![Smilefjeskartet: kart over Norge med klynger av smilefjes](images/smilefjeskartet.jpg)](https://smilefjeskartet.no)
+[Last ned i App Store](https://apps.apple.com/no/app/varde-studie-og-trening/id6843937912) · [Mer om Varde](projects/varde/README.md) · iPhone og iPad
 
-**[smilefjeskartet.no](https://smilefjeskartet.no)** viser alle Mattilsynets smilefjestilsyn på ett kart. Over 45 000 tilsyn hos rundt 8 700 serveringssteder, med historikk for hvert sted, statistikk for kommuner, fylker og kjeder, og to modeller som anslår hvem som får tilsyn neste gang og hvordan det går. Nye data hentes hver morgen.
+## «Tør jeg spise der?»
 
-Next.js · TypeScript · MapLibre GL · Vitest · Playwright · [kildekode](https://github.com/JonasW04/smilefjeskart)
+[![Smilefjeskartet: Hvor rent er kjøkkenet? Et blidt, et skeptisk og et surt smilefjes ved siden av et kart over Norge.](images/smilefjeskartet.jpg)](https://smilefjeskartet.no)
 
-## Skoleveianalyse
+**Smilefjeskartet** legger alle Mattilsynets smilefjestilsyn på ett kart: over 45 000 tilsyn hos rundt 8 700 serveringssteder siden 2016, ferske hver morgen. Søk opp stamstedet ditt på eget ansvar.
 
-[![Skoleveianalyse: forsiden med kart over skoleveiene til Berg skole i Larvik](images/skoleveier.jpg)](https://skoleveier.no)
+Spåkula gjetter hvem som får besøk neste gang, med to logistiske regresjonsmodeller og null krystallkuler. Og trenger du enda en grunn til å ikke lese, er det en ny smilefjesquiz hver dag. Kartet er uoffisielt, så ikke klag til Mattilsynet.
 
-**[skoleveier.no](https://skoleveier.no)** finner de farligste delene av skoleveiene til alle 2 326 grunnskoler i Norge. Motoren beregner gangveien fra hver bolig til skolen med data fra NVDB, Nasjonalt skoleregister og Kartverket, finner strekninger og kryssinger med høy fart og uten fortau, og rangerer dem etter hvor mange boliger som har skoleveien sin der. Kommunene får tiltaksliste, kart per skole og rapporter i PDF og Excel.
+[smilefjeskartet.no](https://smilefjeskartet.no) · [Koden](https://github.com/JonasW04/smilefjeskart) · Next.js, TypeScript og MapLibre GL
 
-Python · FastAPI · PostGIS · React · MapLibre GL · Docker · kildekoden er privat
+## «Er det plass på lesesalen?»
 
-## Andre prosjekter
+[![leseplasser.no: Hvor skal du lese? Merkelappene Ledig, Få ledige og Fullt, og en tegning av Nidarosdomen.](images/leseplasser.jpg)](https://leseplasser.no)
 
-- **[country-fare-finder](https://github.com/JonasW04/country-fare-finder).** Du oppgir flyplassen du reiser fra, et land og en periode, og appen finner de billigste kombinasjonene av byer å fly inn til og ut fra.
-- **[Matte3](https://github.com/JonasW04/Matte3).** Øvingsplattform for TMA4422 Matematikk 3C ved NTNU, med gamle eksamensoppgaver sortert etter tema, adaptiv øving og eksamensmodus.
-- **[Personlig-Coach](https://github.com/JonasW04/Personlig-Coach).** AI-treningscoach som henter data fra Strava, Hevy og Withings.
-- **[TogaBot](https://github.com/JonasW04/TogaBot).** Bot som skaffer billetter til toga og andre arrangementer på Samfundet.
+**Leseplasser.no** finner lesesaler, biblioteker og kafeer i 53 byer. I Trondheim kan du se hvor mange som er inne på flere av NTNU-bibliotekene akkurat nå, og alle kan melde fra: Ledig, Få ledige eller Fullt.
+
+Vet siden ikke, sier den «vet ikke». Den gjetter aldri. Det er mer enn man kan si om han som «bare skulle hente kaffe» og fortsatt har jakka si på den beste pulten.
+
+[leseplasser.no](https://leseplasser.no) · Next.js, TypeScript og MapLibre GL
+
+## Ellers i skuffen
+
+- **[TogaBot](https://github.com/JonasW04/TogaBot).** Skaffer billetter til toga og andre arrangementer på Samfundet, så jeg slipper.
+- **[Matte3](https://github.com/JonasW04/Matte3).** Øving til TMA4422 Matematikk 3C, med gamle eksamensoppgaver sortert etter tema.
+- **Skoleveianalyse.** Finner de farligste delene av skoleveiene til alle 2 326 grunnskoler i Norge.
+- **[country-fare-finder](https://github.com/JonasW04/country-fare-finder).** Finner den billigste kombinasjonen av byer å fly inn til og ut fra i et land.
+- **[Personlig-Coach](https://github.com/JonasW04/Personlig-Coach).** AI-treningscoach med data fra Strava, Hevy og Withings.
+
+Vil du heller trykke på ting enn å lese om dem, gjør [jonasaw.no](https://jonasaw.no) nettopp det mulig.
