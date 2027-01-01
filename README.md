@@ -1,5 +1,7 @@
 # Hei, jeg er Jonas
 
+Jeg studerer datateknologi på NTNU og går nå 2. året.
+
 Jeg er glad i å bruke AI. Så glad at AI også har laget denne oversikten over hva jeg har jobbet med. Skulle den skryte litt mye, har jeg selvsagt ingenting med saken å gjøre.
 
 ## «Når var det den øvingen skulle inn?»
@@ -9,6 +11,8 @@ Jeg er glad i å bruke AI. Så glad at AI også har laget denne oversikten over 
 **Varde** samler timeplan, øvinger, jobbvakter og trening i én kalender, så du slipper å lete i fire apper for å finne ut at du egentlig skulle vært på vakt nå. Skriv «øving IT2805 fredag 14», så plukker den ut dato, klokkeslett og emne. Også uten nett.
 
 Timeplaner fra 17 universiteter og høyskoler, frister fra Canvas og vakter fra Tidsbanken. ChatGPT og Claude kan lese og endre kalenderen. Og siden en kalender fortjener utsikt, har 197 steder i Norge fått sin egen tegning.
+
+Selv bruker jeg Varde med kobling til AI-assistenter som Dot, Grok Bot eller Muse til å holde styr på egen kalender.
 
 [Last ned i App Store](https://apps.apple.com/no/app/varde-studie-og-trening/id6843937912) · [Mer om Varde](projects/varde/README.md) · iPhone og iPad
 
