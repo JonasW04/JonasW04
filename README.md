@@ -1,8 +1,6 @@
 # Hei, jeg er Jonas
 
-Jeg studerer datateknologi på NTNU. Noen lurer på meningen med livet. Jeg lurer på når øvingen skulle inn, om sushisjappa vasker benken og om det er plass på lesesalen.
-
-Så jeg har laget noe til alle tre.
+Jeg er glad i å bruke AI. Så glad at AI også har laget denne oversikten over hva jeg har jobbet med. Skulle den skryte litt mye, har jeg selvsagt ingenting med saken å gjøre.
 
 ## «Når var det den øvingen skulle inn?»
 
@@ -38,7 +36,6 @@ Vet siden ikke, sier den «vet ikke». Den gjetter aldri. Det er mer enn man kan
 
 - **[TogaBot](https://github.com/JonasW04/TogaBot).** Skaffer billetter til toga og andre arrangementer på Samfundet, så jeg slipper.
 - **[Matte3](https://github.com/JonasW04/Matte3).** Øving til TMA4422 Matematikk 3C, med gamle eksamensoppgaver sortert etter tema.
-- **Skoleveianalyse.** Finner de farligste delene av skoleveiene til alle 2 326 grunnskoler i Norge.
 - **[country-fare-finder](https://github.com/JonasW04/country-fare-finder).** Finner den billigste kombinasjonen av byer å fly inn til og ut fra i et land.
 - **[Personlig-Coach](https://github.com/JonasW04/Personlig-Coach).** AI-treningscoach med data fra Strava, Hevy og Withings.
 
